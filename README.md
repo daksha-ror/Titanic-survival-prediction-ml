@@ -10,9 +10,6 @@ Predicts whether a Titanic passenger survived, using Logistic Regression and Ran
 
 ## Results
 | Model | Test accuracy |
-
-|---|---|
-
 | Logistic Regression | ~79% |
 | Random Forest | ~84% |
 Both models predicted deaths better then survivals
